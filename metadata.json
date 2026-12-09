@@ -1,0 +1,6 @@
+{
+  "name": "MONOBLOCK",
+  "description": "입체적인 건축 블록 디자인과 기믹이 어우러진 2.5D 미로찾기 퍼즐 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
